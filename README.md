@@ -13,7 +13,7 @@ Boolean Functions
 ## Files to be Created
 
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
-
+```
 ## Design / RTL Program
 // gedit mux_demux.v
 module mux2to1 (
@@ -76,7 +76,7 @@ hierarchy
  #10 $finish;
  end
 endmodule
-
+```
 ## Truth Table
 
 ### 2:1 Multiplexer
